@@ -22,6 +22,7 @@ dotnet build
 dotnet test
 ```
 
+GitHub Actions runs the same build and tests on Ubuntu for every pull request and push to `main` (`.github/workflows/ci.yml`), with no sample recordings.
 The tests replay generated `.ibt` files through the real SDK, so they need no iRacing install.
 Tests against real recordings read every `.ibt` in `COCOACH_IBT_DIR` (default `samples/ibt/`) and are skipped when it has none.
 To run them on public sample recordings (Apache-2.0, about 46 MB, pinned by commit and SHA-256):
